@@ -40,7 +40,8 @@ else:
     print("skaitlis nav starp 10 un 20")
 
 for i in range(1, 11):
-     print
+     print(i)
+
 
 
 
